@@ -2,7 +2,18 @@
 
 ### Customised India Holidays by People Holidays in Mulund West Mumbai
 
-People Holidays plans customised India tour packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. Every trip is designed around your dates and interests and the people travelling.
+People Holidays plans customised India tour packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. We tailor private holidays to your dates and interests. Fixed departure tours follow a set schedule.
+
+## Planning a holiday in India
+
+Use these checklists to plan the journey between stops as well as the time you spend there.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Weekend getaways from Mumbai](guides/weekend-getaways-from-mumbai.md) | Work out how much time you’ll have on a two- or three-night break |
+| [Wildlife safaris](guides/wildlife-safaris.md) | Match the lodge, park gate and safari slot |
+| [Senior citizen holidays](guides/senior-citizen-holidays.md) | Check walking distances, access and rest time |
+| [NRI travel planning in India](guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
 
 ## India destinations we plan
 
