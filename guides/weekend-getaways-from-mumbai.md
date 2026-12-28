@@ -1,4 +1,4 @@
-# Weekend getaways from Mumbai
+# Weekend getaways from Mumbai for two or three nights
 
 ## Is a two-night break enough from Mumbai?
 
@@ -17,6 +17,23 @@ Suppose you can leave Mulund at 6 pm on Friday and must be home by 7 pm on Sunda
 These times illustrate the calculation. Replace them with estimates for your actual route.
 
 **Add a third night** if the main outing needs an early start after a late arrival. For a short stay, ask whether Sunday checkout leaves time to use the property or store bags.
+
+## Which stay gives us more time together?
+
+Compare the last practical arrival time with the first activity you care about. If dinner is the highlight of a Friday birthday trip, a stay that keeps the kitchen open for your arrival may be more useful than an extra attraction on Saturday.
+
+| Part of the break | Two nights away | Three nights away |
+|---|---|---|
+| Friday | Travel after work and arrange a late check-in. | Leave at the same time and keep dinner flexible. |
+| Saturday | Choose one main outing or a pool day. | Start slowly and stay close to the property. |
+| Sunday | Check out and leave time for the return drive. | Use the full day for a longer outing. |
+| Monday | Back in Mumbai. | Check out and return after breakfast. |
+
+### Enquiry for a short break
+
+> Eight of us are leaving Mulund on Friday evening. Can you compare Lonavala and Alibaug for two nights, with dinner on arrival, four bedrooms and a Sunday return before 7 pm?
+
+[Compare villas and resorts for a group](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/luxe-stays-private-villas.md)
 
 ---
 

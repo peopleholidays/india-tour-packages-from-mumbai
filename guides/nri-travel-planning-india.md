@@ -1,4 +1,4 @@
-# NRI travel planning in India
+# India travel planning for NRIs visiting family and arranging pilgrimages
 
 ## How do we plan an India trip when relatives arrive on different flights?
 
@@ -25,6 +25,26 @@ For the return, work backwards from the earliest flight home. Ask how the plan c
 Keep flight details and identity documents in a private family record.
 
 [Explore pilgrimage tours in India](https://www.peopleholidays.in/pilgrimage)
+
+## Where should we put the pilgrimage in a short India visit?
+
+For a nine-night visit with a family function in Mumbai, sketch the nights before arranging sightseeing. Here is one way to keep everyone together without changing the date of the function.
+
+| Nights | Base | What to organise |
+|---|---|---|
+| 1–2 | Mumbai | Separate arrivals, a free morning and the family event |
+| 3–6 | Chosen pilgrimage destination | Transfers, a planned visit, rest time and a flexible day |
+| 7–9 | Mumbai | Time with relatives and onward flight preparation |
+
+This example assumes the destination works with four nights away. Ask for an actual door-to-door route before confirming. For remote journeys or multiple temples, allow the time the route requires.
+
+### If you are arranging the trip for parents in India
+
+> I am organising a yatra from overseas. My parents will start in Mumbai and prefer short drives. Can you send a day-by-day plan showing their pickup, hotel, walking time and local contact? Please include a suitable time for a call with all of us.
+
+Share the final itinerary in local time. Agree on who will receive any updates while you are in different time zones.
+
+[Read the NRI pilgrimage guide](https://github.com/peopleholidays/customised-pilgrimage-tours-india) · [Plan your India visit](https://www.peopleholidays.in/contact-us)
 
 ---
 
