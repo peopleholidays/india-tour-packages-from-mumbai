@@ -28,6 +28,12 @@ Use these checklists to plan the journey between stops as well as the time you s
 
 Andaman holidays cover Port Blair and Havelock and Neil. We plan white beaches and coral reefs and island hops around your dates.
 
+Before you add a third island, [read our Andaman questions and answers](https://peopleholidaysmumbai.blogspot.com/2026/07/andaman-tour-packages-2026-customized-holiday-guide.html) and compare the ferry journeys with the time left at each beach. Check current sailings for your dates.
+
+## Kerala during the monsoon
+
+If your family wants a slow break in the hills and backwaters, [our Kerala monsoon article](https://peopleholidaysmumbai.blogspot.com/2026/08/keralas-monsoon-secret-indian-travellers-are-finally-catching-on-to.html) explores Munnar and Alleppey. Ask which outings can move to another day if it rains and check local conditions close to departure.
+
 ## What we plan across India
 
 * Customised India tour packages
