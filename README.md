@@ -1,8 +1,8 @@
 # India Tour Packages from Mumbai
 
-### Customised India Holidays by People Holidays in Mulund West Mumbai
+A four-night island holiday and a four-night road trip can leave you with very different amounts of free time. Start with the [India destination comparison](#india-destinations-we-plan), then check the journey between each overnight stop.
 
-People Holidays plans customised India tour packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. We tailor private holidays to your dates and interests. Fixed departure tours follow a set schedule.
+People Holidays plans customised trips from Mulund West, Mumbai. Our team has worked in travel since 2000. [Browse India tour packages](https://www.peopleholidays.in/categories/incredible_india) for current routes and inclusions.
 
 ## Planning a holiday in India
 
@@ -17,12 +17,30 @@ Use these checklists to plan the journey between stops as well as the time you s
 
 ## India destinations we plan
 
-* Kerala
-* Andaman
-* Gujarat
-* North East India
-* Meghalaya
-* and more
+### Which destinations fit a short break?
+
+These examples use trips in the People Holidays [destination directory](https://www.peopleholidays.in/destinations). A listed duration covers the tour itself. Allow extra time if your journey from home requires a night at the starting point.
+
+| Destination | Example to compare | Question to settle before choosing |
+|---|---|---|
+| Andaman | Five days or six days across the islands | If you add Neil Island, how much beach time remains after ferries and check-ins? |
+| Lakshadweep | A three-day stay or five days with Agatti and Kavaratti | Which days can you spend on the water once you account for arrival and departure? |
+| Gujarat | Four days in Kutch or a six-day temple journey | Is the White Rann or a particular darshan the reason for the trip? Set that date first. |
+| Meghalaya | Four days in the hills | How much of day one will you have after the journey from your arrival point? |
+| Rajasthan | Four days on the Golden Triangle or six days exploring Rajasthan | Would you keep another sightseeing stop if it meant a different hotel every night? |
+| South India | Five days with a choice of routes | Compare the longest drive and the number of mornings you have to pack. |
+
+### What if we have a week or want a slower pace?
+
+| Destination | Starting point | What to ask for |
+|---|---|---|
+| Kerala | A six-day honeymoon | Ask for the number of nights in each place and which afternoons are free. |
+| Himachal | A seven-day mountain holiday | Mark the longest road transfer and leave that evening free. |
+| Jammu | A six- or eight-day journey | If visiting temples, include time on foot and time waiting as well as driving. |
+| Kashmir | A custom enquiry | Send your dates and preferred overnight stops. Ask for the route and availability in writing. |
+| North East | A six-day regional trip | Compare it with a Meghalaya-only trip using the same arrival and return flights. |
+
+If you arrive on Thursday evening and leave on Monday morning, Friday through Sunday are your three full days. For each quote, subtract time spent changing hotels. If you lose most of Saturday to a transfer, ask what a single base would cost.
 
 ## Andaman island escapes
 
@@ -83,7 +101,7 @@ Yes. People Holidays plans wildlife safari tours in India including Jawai and Sa
 Yes. People Holidays plans honeymoon holidays and family holidays within India. We start with a personal consultation and design the trip around you.
 
 ### Why choose People Holidays for India tour packages?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. Every holiday is customised around you with personal consultation and clear communication before and during your trip.
+People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. We plan the order of visits, stays and transfers with your family and explain which bookings have fixed timings.
 
 ### How do I plan an India holiday with People Holidays?
 Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us where you want to go and when and who is travelling.
