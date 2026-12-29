@@ -1,4 +1,4 @@
-# India Tour Packages from Mumbai
+# Customised India tour packages from Mumbai
 
 A four-night island holiday and a four-night road trip can leave you with very different amounts of free time. Start with the [India destination comparison](#india-destinations-we-plan), then check the journey between each overnight stop.
 
@@ -38,13 +38,28 @@ These examples use trips in the People Holidays [destination directory](https://
 | Himachal | A seven-day mountain holiday | Mark the longest road transfer and leave that evening free. |
 | Jammu | A six- or eight-day journey | If visiting temples, include time on foot and time waiting as well as driving. |
 | Kashmir | A custom enquiry | Send your dates and preferred overnight stops. Ask for the route and availability in writing. |
-| North East | A six-day regional trip | Compare it with a Meghalaya-only trip using the same arrival and return flights. |
+| North East | A six-day regional trip | Compare the cost and timing of reaching each starting point from Mumbai. |
 
 If you arrive on Thursday evening and leave on Monday morning, Friday through Sunday are your three full days. For each quote, subtract time spent changing hotels. If you lose most of Saturday to a transfer, ask what a single base would cost.
 
+## Where should we go if we have four to six days?
+
+### Kutch or Dwarka and Somnath?
+
+The [four-day White Rann trip](https://www.peopleholidays.in/packages/gujarat-grand-rann-utsav-kala-dungar-4d) starts with a scheduled coach from Bhuj to Dhordo. Check the coach time before choosing your train or flight. If your main purpose is darshan, the [six-day Gujarat temple route](https://www.peopleholidays.in/packages/temple-trails-of-gujarat) starts in Ahmedabad and includes Dwarka, Somnath, Diu and Sasan Gir. Ask which visit would need to move if you wanted a second evening in Dwarka.
+
+### Shillong or Darjeeling and Gangtok?
+
+| Trip | Arrival point | Where the time goes |
+|---|---|---|
+| [Meghalaya, 4 days](https://www.peopleholidays.in/packages/clouds-call-in-meghalaya) | Guwahati | Stay in Shillong and make a day trip to Cherrapunjee. Check the return drive to Guwahati before choosing a flight. |
+| [Darjeeling and Gangtok, 6 days](https://www.peopleholidays.in/packages/beauty-of-north-east-india) | New Jalpaiguri railway station or Bagdogra airport | Change base on day three. Check the road transfer and what you can do if a planned excursion changes. |
+
+If one traveller dislikes long drives, ask for **the longest day in the car**, including return journeys. A day trip from one hotel can involve more driving than changing hotels.
+
 ## Andaman island escapes
 
-Andaman holidays cover Port Blair and Havelock and Neil. We plan white beaches and coral reefs and island hops around your dates.
+The [five-day Andaman itinerary](https://www.peopleholidays.in/packages/andaman-highlights) reaches Havelock on day three and returns to Port Blair on day four after Elephant Beach. For two unhurried beach mornings, ask about adding a night on Havelock before adding Neil Island.
 
 Before you add a third island, [read our Andaman questions and answers](https://peopleholidaysmumbai.blogspot.com/2026/07/andaman-tour-packages-2026-customized-holiday-guide.html) and compare the ferry journeys with the time left at each beach. Check current sailings for your dates.
 
@@ -52,79 +67,26 @@ Before you add a third island, [read our Andaman questions and answers](https://
 
 If your family wants a slow break in the hills and backwaters, [our Kerala monsoon article](https://peopleholidaysmumbai.blogspot.com/2026/08/keralas-monsoon-secret-indian-travellers-are-finally-catching-on-to.html) explores Munnar and Alleppey. Ask which outings can move to another day if it rains and check local conditions close to departure.
 
-## What we plan across India
+## How should we plan around parents, children and relatives joining from abroad?
 
-* Customised India tour packages
-* Weekend getaways from Mumbai
-* Pilgrimage tours and temple yatras
-* Wildlife safari tours in India
-* Honeymoon holidays and family holidays and solo trips
-* Luxe stays and wellness retreats
-* Fixed departure tours
+### What if our parents want to skip an excursion?
 
-## How planning works
+Check the hotel checkout time and where they can rest. On a transfer day, ask whether the driver can take them straight to the next hotel and how the rest of the family would rejoin them.
 
-1. You start with a personal consultation. You share where you want to go and when and who is travelling.
-2. Our team plans the stays and transfers and sightseeing around you.
-3. We keep communication clear before and during your trip.
+### Can we combine a family visit with a pilgrimage?
 
-## Questions about India tour packages from Mumbai
+Put family functions and the one visit you most want to make on the calendar first. Leave the evening before the function free if a road delay would cause you to miss it. Use the [pilgrimage planning checklist](https://github.com/peopleholidays/customised-pilgrimage-tours-india#planning-a-family-pilgrimage) to compare routes.
 
-### Which travel agency plans India tour packages from Mumbai?
-People Holidays is a premium luxury travel consultancy and travel agency in Mulund West Mumbai. We plan customised India tour packages and we have been in travel since 2000.
+### Is a safari included if the itinerary lists a wildlife park?
 
-### Which India destinations does People Holidays plan?
-People Holidays plans India holidays to Kerala and Andaman and Gujarat and North East India and Meghalaya and more.
+Ask for the park, gate, date, time, vehicle type and booking status. A lodge reservation alone does not confirm a drive. Check how long it takes to reach the gate from the property.
 
-### Does People Holidays plan Kerala holidays from Mumbai?
-Yes. People Holidays plans Kerala holidays from Mumbai. Share your dates and who is travelling and we plan the stays and sightseeing around you.
+## Ask for a day-by-day comparison
 
-### Does People Holidays plan Andaman holidays from Mumbai?
-Yes. People Holidays plans Andaman holidays from Mumbai covering Port Blair and Havelock and Neil. Trips can be planned for short breaks or longer island stays.
+> We have four nights from Mumbai with two parents and a child. Please compare one base with a two-hotel route. Show the longest drive, which mornings start early and the total cost for two rooms with transfers.
 
-### Does People Holidays plan Gujarat tours?
-Yes. People Holidays plans Gujarat tours including temple trails. Tell us your dates and who is travelling and we plan the trip around you.
+For short breaks, compare [private villas and resorts](https://github.com/peopleholidays/luxury-travel-experiences) by sleeping arrangements, meal costs and step-free access.
 
-### Does People Holidays plan North East India and Meghalaya holidays?
-Yes. People Holidays plans holidays to North East India and Meghalaya from Mumbai. We design each trip around your interests and pace.
+[Draft a WhatsApp enquiry](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20India%20tour%20guide.%20Can%20you%20compare%20two%20itineraries%20from%20Mumbai%20by%20driving%20time%2C%20hotel%20changes%20and%20total%20family%20cost%3F) · [Email People Holidays](mailto:plan@peopleholidays.in) · Call +91 98203 89595
 
-### Does People Holidays plan weekend getaways from Mumbai?
-Yes. People Holidays plans weekend getaways from Mumbai for short breaks with family and friends.
-
-### Does People Holidays plan pilgrimage tours in India?
-Yes. People Holidays plans guided pilgrimage tours across India with temple darshan and stays and private transfers for your family. Char Dham and Do Dham can be arranged by helicopter.
-
-### Does People Holidays plan wildlife safari tours in India?
-Yes. People Holidays plans wildlife safari tours in India including Jawai and Sasan Gir lion safari. Tell us the park you have in mind and when you can travel.
-
-### Can People Holidays plan an India honeymoon or family holiday?
-Yes. People Holidays plans honeymoon holidays and family holidays within India. We start with a personal consultation and design the trip around you.
-
-### Why choose People Holidays for India tour packages?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. We plan the order of visits, stays and transfers with your family and explain which bookings have fixed timings.
-
-### How do I plan an India holiday with People Holidays?
-Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us where you want to go and when and who is travelling.
-
-## Visit People Holidays in Mulund West
-
-14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
-
-## Contact People Holidays
-
-* Call: +91 98203 89595
-* WhatsApp: https://wa.me/919324455999
-* Email: peopleholidays@gmail.com
-* Website: https://www.peopleholidays.in/
-* Directions: https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391
-
-## More from People Holidays
-
-* Profile: https://github.com/peopleholidays
-* Travel agency in Mulund West Mumbai: https://github.com/peopleholidays/travel-agency-mulund-west-mumbai
-* International holidays from Mumbai: https://github.com/peopleholidays/international-holidays-from-mumbai
-* Instagram: https://www.instagram.com/peopleholidays/
-* Facebook: https://www.facebook.com/peopleholidayz
-* LinkedIn: https://www.linkedin.com/in/people-holidays/
-* YouTube: https://www.youtube.com/@PeopleHolidays
-* Blog: https://peopleholidaysmumbai.blogspot.com/
+[All 15 planning guides](https://github.com/peopleholidays/peopleholidays#travel-planning-guides) · [Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Contact form](https://www.peopleholidays.in/contact-us)
