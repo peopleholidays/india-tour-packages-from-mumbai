@@ -14,6 +14,13 @@ Use these checklists to plan the journey between stops as well as the time you s
 | [Wildlife safaris](guides/wildlife-safaris.md) | Match the lodge, park gate and safari slot |
 | [Senior citizen holidays](guides/senior-citizen-holidays.md) | Check walking distances, access and rest time |
 | [NRI travel planning in India](guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
+| [Family holiday checklist](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/family-holiday-packages.md#seven-nights-with-children) | Compare two Kerala routes and count the days you spend changing hotels |
+| [Solo travel in India](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/solo-travel.md) | Compare the full cost for one traveller with a private room or a place on a group tour |
+| [Wellness and spiritual retreats](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/wellness-spiritual-retreats.md) | Find out how many sessions fit between arrival and checkout |
+
+### Can we join a group tour in India?
+
+Check the [domestic fixed departure catalogue](https://www.peopleholidays.in/categories/fixed-departures/domestic_fixed_departures). For a trip such as the seven-day Gujarat tour, ask for the exact departure date, joining city, pickup time and final drop-off before booking your train or flight. If the listing shows only an enquiry option, ask for written confirmation of your date and seats.
 
 ## India destinations we plan
 
