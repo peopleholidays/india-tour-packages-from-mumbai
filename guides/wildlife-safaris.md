@@ -32,6 +32,8 @@ Ask each property for the drive time to the **same gate** for the **same reporti
 
 > We have two nights for Gir and would like one morning safari. Please compare lodge options for the available gate and separate the cost of the room, vehicle, guide and park entry.
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20wildlife%20safaris.%20Could%20you%20help%20me%20compare%20safari%20timings%20and%20nearby%20lodges%3F) · Mention your preferred park, travel month and group size.
+
 ---
 
 [Wildlife holidays](https://www.peopleholidays.in/services/wildlife-safari)

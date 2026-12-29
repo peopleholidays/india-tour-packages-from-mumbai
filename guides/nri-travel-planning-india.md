@@ -46,6 +46,8 @@ Share the final itinerary in local time. Agree on who will receive any updates w
 
 [Read the NRI pilgrimage guide](https://github.com/peopleholidays/customised-pilgrimage-tours-india) · [Plan your India visit](https://www.peopleholidays.in/contact-us)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20India%20travel%20for%20NRIs.%20Could%20you%20help%20us%20coordinate%20our%20arrivals%20and%20plan%20our%20time%20in%20India%3F) · Mention arrival cities, dates and any fixed family commitments.
+
 ---
 
 [Senior citizen holidays](senior-citizen-holidays.md)

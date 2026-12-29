@@ -35,6 +35,8 @@ Compare the last practical arrival time with the first activity you care about. 
 
 [Compare villas and resorts for a group](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/luxe-stays-private-villas.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20weekend%20getaways%20from%20Mumbai.%20Could%20you%20suggest%20a%20short%20break%20that%20fits%20our%20departure%20and%20return%20times%3F) · Add your starting area, weekend dates and group size.
+
 ---
 
 [Weekend breaks near Mumbai](https://www.peopleholidays.in/services/weekend-getaways)

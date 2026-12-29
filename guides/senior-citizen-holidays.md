@@ -38,6 +38,8 @@ Discuss the revised plan with the travellers themselves. If a requirement is ess
 
 [Discuss a holiday with People Holidays](https://www.peopleholidays.in/contact-us) · [Planning across three generations](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20senior%20citizen%20holidays.%20Could%20you%20suggest%20a%20route%20with%20comfortable%20travel%20days%20and%20time%20to%20rest%3F) · Mention the destination, travel month and preferred pace.
+
 ---
 
 [NRI travel planning in India](nri-travel-planning-india.md)
